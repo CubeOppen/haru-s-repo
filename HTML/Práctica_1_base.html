@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es-NI">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera página web</title>
+    <script src="Interactividad.js" defer></script>
+
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+            color: #1f2937;
+            background: #f6f7f9;
+        }
+
+        main {
+            width: min(680px, 100%);
+            padding: clamp(28px, 6vw, 48px);
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 16px;
+            box-shadow: 0 12px 40px rgba(31, 41, 55, 0.08);
+        }
+
+        h1 {
+            margin: 0 0 16px;
+            font-size: clamp(2rem, 6vw, 3rem);
+            letter-spacing: -0.04em;
+        }
+
+        p {
+            margin: 0 0 14px;
+            line-height: 1.7;
+            color: #4b5563;
+        }
+
+        nav {
+            margin-top: 28px;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        nav a {
+            display: inline-block;
+            padding: 10px 16px;
+            color: #1f2937;
+            text-decoration: none;
+            border: 1px solid #d1d5db;
+            border-radius: 999px;
+            transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+        }
+
+        nav a:hover,
+        nav a:focus-visible {
+            color: #ffffff;
+            background: #2563eb;
+            border-color: #2563eb;
+        }
+
+        nav a:focus-visible {
+            outline: 3px solid rgba(37, 99, 235, 0.25);
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Sobre mí</h1>
+        <p>Hola, me llamo Kenett, tengo 21 años. Esta es mi primera vez creando una página web con 
+            Visual Studio Code.
+             Aunque no sea de servidor, me siento muy feliz por haber hecho esto.</p>
+        <p>Este es un texto de prueba. Espero que, en el futuro, pueda crear mi propia app.</p>
+        <p>Por favor, toca uno de los tres botones para navegar entre las páginas de prueba que he creado.</p>
+        <nav aria-label="Páginas de prueba">
+            <ul>
+                <li id="page1"><a href="Práctica_2.html">Página Nº1</a></li>
+                <li id="page2"><a href="Práctica_3.html">Página Nº2</a></li>
+                <li id="page3"><a href="Práctica_4.html">Página Nº3</a></li>
+            </ul>
+        </nav>
+    </main>
+</body>
+</html>
+
